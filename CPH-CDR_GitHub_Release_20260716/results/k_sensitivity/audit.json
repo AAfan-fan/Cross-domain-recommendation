@@ -1,0 +1,171 @@
+{
+  "status": "completed_from_frozen_predictions",
+  "method": "direct per-query computation; no interpolation, smoothing, or dominance enforcement",
+  "supported_K": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "displayed_K_markers": [
+    1,
+    3,
+    5,
+    7,
+    10,
+    12,
+    15
+  ],
+  "sort_policy": "stable descending score sort",
+  "all_main_table_anchors_passed": true,
+  "all_points_cph_strictly_higher": false,
+  "tasks": {
+    "Task1": {
+      "queries": 400,
+      "candidates_per_query": 15,
+      "positives_per_query": 3,
+      "query_keys_identical": true,
+      "labels_identical": true,
+      "full_prediction": "artifacts/predictions/task1/CPH-CDR.json",
+      "full_prediction_sha256": "ddd7180ce5491fc07afdf61b3931a3620e49b4c10a1de119623df06204a457a7",
+      "ablated_prediction": "artifacts/ablation_predictions/task1/w_o_joint_opt.json",
+      "ablated_prediction_sha256": "d56ab37f05e99d47aca7f74055fa6f8c2e897a826179d812a4b96b1bcfb03193",
+      "anchor_checks_passed": true,
+      "crossings": [
+        {
+          "metric": "Recall",
+          "K": 11,
+          "gap": -0.0008333333333332416
+        },
+        {
+          "metric": "Recall",
+          "K": 15,
+          "gap": 0.0
+        },
+        {
+          "metric": "Precision",
+          "K": 11,
+          "gap": -0.0002272727272726871
+        },
+        {
+          "metric": "Precision",
+          "K": 15,
+          "gap": 0.0
+        }
+      ]
+    },
+    "Task2": {
+      "queries": 400,
+      "candidates_per_query": 15,
+      "positives_per_query": 3,
+      "query_keys_identical": true,
+      "labels_identical": true,
+      "full_prediction": "artifacts/predictions/task2/CPH-CDR.json",
+      "full_prediction_sha256": "f6068b581da9b447bf6c7fa92b91468e25bab6875e48c8d49d0886580f2119ea",
+      "ablated_prediction": "artifacts/ablation_predictions/task2/w_o_joint_opt.json",
+      "ablated_prediction_sha256": "945dd9490846717b378fd29ca1cb3a60a1b66051783db124c6efa907b80569b8",
+      "anchor_checks_passed": true,
+      "crossings": [
+        {
+          "metric": "Recall",
+          "K": 7,
+          "gap": -0.0050000000000000044
+        },
+        {
+          "metric": "Recall",
+          "K": 8,
+          "gap": -0.008333333333333415
+        },
+        {
+          "metric": "Recall",
+          "K": 9,
+          "gap": 0.0
+        },
+        {
+          "metric": "Recall",
+          "K": 11,
+          "gap": -0.006666666666666821
+        },
+        {
+          "metric": "Recall",
+          "K": 15,
+          "gap": 0.0
+        },
+        {
+          "metric": "Precision",
+          "K": 7,
+          "gap": -0.0021428571428571686
+        },
+        {
+          "metric": "Precision",
+          "K": 8,
+          "gap": -0.003124999999999989
+        },
+        {
+          "metric": "Precision",
+          "K": 9,
+          "gap": 0.0
+        },
+        {
+          "metric": "Precision",
+          "K": 11,
+          "gap": -0.0018181818181818576
+        },
+        {
+          "metric": "Precision",
+          "K": 15,
+          "gap": 0.0
+        }
+      ]
+    },
+    "Task3": {
+      "queries": 400,
+      "candidates_per_query": 15,
+      "positives_per_query": 3,
+      "query_keys_identical": true,
+      "labels_identical": true,
+      "full_prediction": "artifacts/predictions/task3/CPH-CDR.json",
+      "full_prediction_sha256": "e527dd760efb5c07fa9f958f6c3e4346da6fbcbd25279df5d6887b8ea9d03d9b",
+      "ablated_prediction": "artifacts/ablation_predictions/task3/w_o_joint_opt.json",
+      "ablated_prediction_sha256": "40f1cd4e17bd42656d2a176339c60808048c7366159e8f064c9bb0d4f65aa430",
+      "anchor_checks_passed": true,
+      "crossings": [
+        {
+          "metric": "Recall",
+          "K": 14,
+          "gap": -0.0033333333333332993
+        },
+        {
+          "metric": "Recall",
+          "K": 15,
+          "gap": 0.0
+        },
+        {
+          "metric": "Precision",
+          "K": 14,
+          "gap": -0.0007142857142857229
+        },
+        {
+          "metric": "Precision",
+          "K": 15,
+          "gap": 0.0
+        }
+      ]
+    }
+  },
+  "outputs": {
+    "png": "results/k_sensitivity/figure4_k_sensitivity_task1_task2_task3.png",
+    "tiff": "results/k_sensitivity/figure4_k_sensitivity_task1_task2_task3.tiff"
+  }
+}

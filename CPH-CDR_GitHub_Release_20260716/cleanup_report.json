@@ -1,0 +1,154 @@
+{
+  "timestamp": "2026-07-16T10:09:45",
+  "project_root": "LOCAL_PATH_OMITTED/gwcdr_five_model_strict_protocol_20260715",
+  "mode": "execute",
+  "target_count": 36,
+  "total_bytes": 1287224406,
+  "targets": [
+    {
+      "path": "__pycache__",
+      "size_bytes": 103043
+    },
+    {
+      "path": "randomized_task1_protocol",
+      "size_bytes": 35444644
+    },
+    {
+      "path": "task3_protocol_v3",
+      "size_bytes": 38144069
+    },
+    {
+      "path": "results/task1_randomized",
+      "size_bytes": 198629530
+    },
+    {
+      "path": "results/task1_randomized_trajectory_replay",
+      "size_bytes": 140349735
+    },
+    {
+      "path": "results/task1_gwcdr_smoke",
+      "size_bytes": 497530
+    },
+    {
+      "path": "results/task3_protocol_v3",
+      "size_bytes": 483816
+    },
+    {
+      "path": "results/task1",
+      "size_bytes": 1608253
+    },
+    {
+      "path": "results/auc_training_keypoints_9",
+      "size_bytes": 20892
+    },
+    {
+      "path": "results/three_task_test_auc_keypoints_final_highest",
+      "size_bytes": 143106
+    },
+    {
+      "path": "results/task1_protocol_v2/CPH-CDR-mf-recall",
+      "size_bytes": 93320
+    },
+    {
+      "path": "results/task1_protocol_v2/CPH-CDR-late-fusion",
+      "size_bytes": 85079
+    },
+    {
+      "path": "results/task3_protocol_v2/CPH-CDR-item-cv",
+      "size_bytes": 470707
+    },
+    {
+      "path": "results/task3_protocol_v2/CPH-CDR-linear",
+      "size_bytes": 464145
+    },
+    {
+      "path": "results/task1_protocol_v2/UGUFDT/epoch_checkpoints",
+      "size_bytes": 97353128
+    },
+    {
+      "path": "results/task1_protocol_v2/MCRPL/epoch_checkpoints",
+      "size_bytes": 134405820
+    },
+    {
+      "path": "results/task1_protocol_v2/NATR/epoch_checkpoints",
+      "size_bytes": 94706092
+    },
+    {
+      "path": "results/task2_protocol_v2/UGUFDT/epoch_checkpoints",
+      "size_bytes": 97355944
+    },
+    {
+      "path": "results/task2_protocol_v2/MCRPL/epoch_checkpoints",
+      "size_bytes": 80644644
+    },
+    {
+      "path": "results/task2_protocol_v2/NATR/epoch_checkpoints",
+      "size_bytes": 62915908
+    },
+    {
+      "path": "results/task3_protocol_v2/UGUFDT/epoch_checkpoints",
+      "size_bytes": 97355944
+    },
+    {
+      "path": "results/task3_protocol_v2/MCRPL/epoch_checkpoints",
+      "size_bytes": 134407740
+    },
+    {
+      "path": "results/task3_protocol_v2/NATR/epoch_checkpoints",
+      "size_bytes": 65481028
+    },
+    {
+      "path": "results/three_task_cph_ablation_20260715/exploratory_rejected_semantic_variant",
+      "size_bytes": 2771642
+    },
+    {
+      "path": "results/three_task_cph_ablation_20260715/superseded_task1_randomized_anchor",
+      "size_bytes": 2937
+    },
+    {
+      "path": "results/test_auc_best_checkpoint_compute.log",
+      "size_bytes": 16266
+    },
+    {
+      "path": "results/three_task_test_auc_9points.json",
+      "size_bytes": 6651
+    },
+    {
+      "path": "results/recompute_test_auc_keypoints_final_highest.log",
+      "size_bytes": 0
+    },
+    {
+      "path": "results/three_task_cph_ablation_20260715/run_formal.log",
+      "size_bytes": 18934
+    },
+    {
+      "path": "results/three_task_cph_ablation_20260715/run_second_pass.log",
+      "size_bytes": 20438
+    },
+    {
+      "path": "results/three_task_cph_ablation_20260715/run_task1_anchor_correction.log",
+      "size_bytes": 19768
+    },
+    {
+      "path": "results/three_task_cph_ablation_20260715/paper_ablation_preview.pdf",
+      "size_bytes": 1357616
+    },
+    {
+      "path": "results/three_task_cph_ablation_20260715/corrected_page_8.png",
+      "size_bytes": 483281
+    },
+    {
+      "path": "results/three_task_cph_ablation_20260715/corrected_page_9.png",
+      "size_bytes": 452826
+    },
+    {
+      "path": "results/three_task_cph_ablation_20260715/paper_page_8.png",
+      "size_bytes": 452870
+    },
+    {
+      "path": "results/three_task_cph_ablation_20260715/paper_page_9.png",
+      "size_bytes": 457060
+    }
+  ],
+  "status": "deleted"
+}

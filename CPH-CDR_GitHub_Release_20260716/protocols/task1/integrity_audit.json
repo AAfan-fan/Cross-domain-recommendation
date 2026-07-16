@@ -1,0 +1,58 @@
+{
+  "status": "passed",
+  "protocol_sha256": "1401f24cb1e28e1606e488fb2f92c1f8326c65c099aca32e640508a559dfd5ff",
+  "checks": {
+    "query_count": true,
+    "candidate_count": true,
+    "proxy_users_disjoint": true,
+    "candidate_items_disjoint": true,
+    "positive_items_disjoint": true,
+    "candidate_positions_shuffled": true,
+    "heldout_edges_removed": true
+  },
+  "counts": {
+    "validation_proxy_users": 22,
+    "test_proxy_users": 18,
+    "validation_candidate_items": 464,
+    "test_candidate_items": 456,
+    "validation_positive_items": 13,
+    "test_positive_items": 13,
+    "heldout_edges_remaining": 0
+  },
+  "positive_position_histograms": {
+    "validation": {
+      "0": 74,
+      "1": 79,
+      "2": 77,
+      "3": 65,
+      "4": 76,
+      "5": 78,
+      "6": 82,
+      "7": 79,
+      "8": 83,
+      "9": 76,
+      "10": 74,
+      "11": 90,
+      "12": 86,
+      "13": 88,
+      "14": 93
+    },
+    "test": {
+      "0": 83,
+      "1": 84,
+      "2": 78,
+      "3": 81,
+      "4": 72,
+      "5": 85,
+      "6": 84,
+      "7": 74,
+      "8": 90,
+      "9": 75,
+      "10": 79,
+      "11": 73,
+      "12": 70,
+      "13": 92,
+      "14": 80
+    }
+  }
+}

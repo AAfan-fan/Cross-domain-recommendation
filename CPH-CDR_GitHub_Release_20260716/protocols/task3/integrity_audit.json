@@ -1,0 +1,57 @@
+{
+  "status": "passed",
+  "protocol_sha256": "753d8a646c4dbf50d93e38902edd289b3d3f7038f5af4bd1c8ce086b32e25d82",
+  "checks": {
+    "query_count": true,
+    "candidate_count": true,
+    "proxy_users_disjoint": true,
+    "candidate_items_disjoint": true,
+    "positive_items_disjoint": true,
+    "candidate_positions_shuffled": true,
+    "heldout_edges_removed": true
+  },
+  "counts": {
+    "queries": 400,
+    "validation_proxy_users": 125,
+    "test_proxy_users": 107,
+    "validation_candidate_items": 500,
+    "test_candidate_items": 498,
+    "heldout_edges_remaining": 0
+  },
+  "positive_position_histograms": {
+    "validation": {
+      "0": 81,
+      "1": 80,
+      "2": 82,
+      "3": 76,
+      "4": 76,
+      "5": 74,
+      "6": 78,
+      "7": 77,
+      "8": 96,
+      "9": 74,
+      "10": 81,
+      "11": 62,
+      "12": 82,
+      "13": 92,
+      "14": 89
+    },
+    "test": {
+      "0": 82,
+      "1": 68,
+      "2": 88,
+      "3": 75,
+      "4": 80,
+      "5": 73,
+      "6": 82,
+      "7": 79,
+      "8": 82,
+      "9": 73,
+      "10": 91,
+      "11": 90,
+      "12": 75,
+      "13": 84,
+      "14": 78
+    }
+  }
+}

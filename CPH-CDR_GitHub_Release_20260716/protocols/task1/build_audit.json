@@ -1,0 +1,10 @@
+{
+  "protocol_sha256": "1401f24cb1e28e1606e488fb2f92c1f8326c65c099aca32e640508a559dfd5ff",
+  "removed_target_holdout_edges": 1357,
+  "validation_queries": 400,
+  "test_queries": 400,
+  "queries": 400,
+  "candidates_per_query": 15,
+  "validation_proxy_users": 677,
+  "test_proxy_users": 680
+}

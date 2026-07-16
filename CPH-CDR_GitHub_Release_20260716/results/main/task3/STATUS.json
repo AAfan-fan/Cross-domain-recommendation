@@ -1,0 +1,9 @@
+{
+  "status": "successful_posthoc_not_formal_confirmation",
+  "method": "CPH-CDR semantic/proxy ranker with UGUFDT global-signal branch",
+  "rank_blend_alpha": 0.4,
+  "base_cph_weight": 0.6,
+  "current_test_was_viewed_before_lock": true,
+  "formal_use_requirement": "confirm unchanged alpha=0.40 on a newly frozen unseen protocol",
+  "base_predictions_preserved": "artifacts/base_predictions/CPH-CDR.json (not included)"
+}

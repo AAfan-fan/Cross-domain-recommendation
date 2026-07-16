@@ -1,0 +1,478 @@
+{
+  "status": "validation_locked_intrinsic_attribution_frozen_test",
+  "test_labels_used": false,
+  "selected_model": "logistic_C0.2",
+  "test_queries": 400,
+  "candidates_per_query": 15,
+  "path_names": [
+    "Community-semantic profile",
+    "Semantic maximum",
+    "Semantic Top-3",
+    "Collaborative maximum",
+    "Collaborative Top-3",
+    "Direct proxy vote",
+    "Item popularity",
+    "Source-item similarity",
+    "Semantic-collaborative interaction",
+    "Popularity interaction"
+  ],
+  "path_base_feature_indices": {
+    "Community-semantic profile": [
+      0,
+      6
+    ],
+    "Semantic maximum": [
+      1,
+      7
+    ],
+    "Semantic Top-3": [
+      2,
+      8
+    ],
+    "Collaborative maximum": [
+      3,
+      9
+    ],
+    "Collaborative Top-3": [
+      4,
+      10
+    ],
+    "Direct proxy vote": [
+      5,
+      11
+    ],
+    "Item popularity": [
+      12
+    ],
+    "Source-item similarity": [
+      13
+    ],
+    "Semantic-collaborative interaction": [
+      14,
+      15,
+      16,
+      17
+    ],
+    "Popularity interaction": [
+      18,
+      19
+    ]
+  },
+  "intercept": -1.7705183692937976,
+  "exact_probability_reconstruction_max_abs_error": 1.7763568394002505e-15,
+  "accepted_prediction_rank_fidelity": 1.0,
+  "accepted_prediction_probability_max_abs_error": 9.989209459604353e-11,
+  "protocol_sha256": "1401f24cb1e28e1606e488fb2f92c1f8326c65c099aca32e640508a559dfd5ff",
+  "graph_sha256": "7499e457577d80aaf6d2a30d3793647140c89418e236e17de60680f5aa2dd8fb",
+  "selection_sha256": "1d1b7f5896ae53114c9b3dae874f82512bc6639efc0176c7e9c34e4d8ee3ba57",
+  "test_predictions_sha256": "cdda2be0db8459c21c1f186403cd4cebf97ca6405211f9f976abd4435bc5f57e",
+  "results_by_K": {
+    "5": {
+      "queries": 400,
+      "fidelity_spearman": {
+        "mean": 1.0,
+        "std": 0.0,
+        "ci95_bootstrap": [
+          1.0,
+          1.0
+        ]
+      },
+      "shuffled_query_fidelity": {
+        "mean": -0.002401785714285715,
+        "std": 0.2765873564498488,
+        "ci95_bootstrap": [
+          -0.028165178571428567,
+          0.025027901785714277
+        ]
+      },
+      "topK_overlap": {
+        "mean": 1.0,
+        "std": 0.0,
+        "ci95_bootstrap": [
+          1.0,
+          1.0
+        ]
+      },
+      "within_query_consistency": {
+        "mean": 0.7631467702805003,
+        "std": 0.05480865705639717,
+        "ci95_bootstrap": [
+          0.757750813308084,
+          0.7684278038657175
+        ]
+      },
+      "shuffled_query_control": {
+        "mean": 0.6401326909466861,
+        "std": 0.09252418417958862,
+        "ci95_bootstrap": [
+          0.6314159952454002,
+          0.6491849977277823
+        ]
+      },
+      "consistency_gap": {
+        "mean": 0.12301407933381416,
+        "std": 0.0849256020153136,
+        "ci95_bootstrap": [
+          0.11508568450428322,
+          0.13176868879332926
+        ]
+      },
+      "dominant_path_share": {
+        "mean": 0.39958343831079546,
+        "std": 0.06051179833488599,
+        "ci95_bootstrap": [
+          0.3937223026777364,
+          0.40559804011982203
+        ]
+      },
+      "top3_path_share": {
+        "mean": 0.7878371470064123,
+        "std": 0.04521981001433069,
+        "ci95_bootstrap": [
+          0.7834611485365693,
+          0.792241127423314
+        ]
+      },
+      "path_entropy_normalized": {
+        "mean": 0.6437330710546786,
+        "std": 0.05213878120932061,
+        "ci95_bootstrap": [
+          0.6385749641228112,
+          0.649139745630857
+        ]
+      },
+      "dominant_path_probability_drop": {
+        "mean": 0.44391269698660385,
+        "std": 0.08879861767285785,
+        "ci95_bootstrap": [
+          0.43530855418063547,
+          0.4525143515815495
+        ]
+      },
+      "random_path_probability_drop": {
+        "mean": 0.12144589009236582,
+        "std": 0.07636606547822353,
+        "ci95_bootstrap": [
+          0.11392893242825265,
+          0.12912502920359398
+        ]
+      },
+      "dominant_vs_random_deletion_advantage": {
+        "mean": 0.32246680689423807,
+        "std": 0.10801549888003197,
+        "ci95_bootstrap": [
+          0.3119502292018766,
+          0.33304575322334373
+        ]
+      },
+      "path_usage": {
+        "active_paths": 9,
+        "distribution": [
+          0.001,
+          0.1165,
+          0.1095,
+          0.366,
+          0.1295,
+          0.0,
+          0.0025,
+          0.036,
+          0.23,
+          0.009
+        ],
+        "largest_share": 0.366,
+        "entropy_normalized": 0.7153768464748419
+      }
+    },
+    "10": {
+      "queries": 400,
+      "fidelity_spearman": {
+        "mean": 1.0,
+        "std": 0.0,
+        "ci95_bootstrap": [
+          1.0,
+          1.0
+        ]
+      },
+      "shuffled_query_fidelity": {
+        "mean": -0.002401785714285715,
+        "std": 0.2765873564498488,
+        "ci95_bootstrap": [
+          -0.02923325892857142,
+          0.02314017857142854
+        ]
+      },
+      "topK_overlap": {
+        "mean": 1.0,
+        "std": 0.0,
+        "ci95_bootstrap": [
+          1.0,
+          1.0
+        ]
+      },
+      "within_query_consistency": {
+        "mean": 0.6971060709809853,
+        "std": 0.048505115022652416,
+        "ci95_bootstrap": [
+          0.6922453428849195,
+          0.702042327544134
+        ]
+      },
+      "shuffled_query_control": {
+        "mean": 0.6054454023241458,
+        "std": 0.07965267766475556,
+        "ci95_bootstrap": [
+          0.5973896628096474,
+          0.6127812005140904
+        ]
+      },
+      "consistency_gap": {
+        "mean": 0.09166066865683949,
+        "std": 0.07478439938720348,
+        "ci95_bootstrap": [
+          0.08445026692745282,
+          0.09959390546774176
+        ]
+      },
+      "dominant_path_share": {
+        "mean": 0.4457084679039691,
+        "std": 0.04407564323989061,
+        "ci95_bootstrap": [
+          0.44137040677487005,
+          0.4498608137101074
+        ]
+      },
+      "top3_path_share": {
+        "mean": 0.8361171973010991,
+        "std": 0.028342081613918522,
+        "ci95_bootstrap": [
+          0.8334913537118958,
+          0.8390401561019754
+        ]
+      },
+      "path_entropy_normalized": {
+        "mean": 0.5805623503904451,
+        "std": 0.03753384169795242,
+        "ci95_bootstrap": [
+          0.5768821695757086,
+          0.5843050935632613
+        ]
+      },
+      "dominant_path_probability_drop": {
+        "mean": 0.2799426453906403,
+        "std": 0.058983403701832963,
+        "ci95_bootstrap": [
+          0.2742239913221022,
+          0.28591267284313154
+        ]
+      },
+      "random_path_probability_drop": {
+        "mean": 0.07484667866845367,
+        "std": 0.03867741647263135,
+        "ci95_bootstrap": [
+          0.07112841098528007,
+          0.07880510707374568
+        ]
+      },
+      "dominant_vs_random_deletion_advantage": {
+        "mean": 0.20509596672218663,
+        "std": 0.06119821320530113,
+        "ci95_bootstrap": [
+          0.199486285778617,
+          0.21115381160915983
+        ]
+      },
+      "path_usage": {
+        "active_paths": 9,
+        "distribution": [
+          0.00675,
+          0.07325,
+          0.1775,
+          0.312,
+          0.14225,
+          0.0,
+          0.0075,
+          0.04225,
+          0.218,
+          0.0205
+        ],
+        "largest_share": 0.312,
+        "entropy_normalized": 0.7621958049510466
+      }
+    },
+    "15": {
+      "queries": 400,
+      "fidelity_spearman": {
+        "mean": 1.0,
+        "std": 0.0,
+        "ci95_bootstrap": [
+          1.0,
+          1.0
+        ]
+      },
+      "shuffled_query_fidelity": {
+        "mean": -0.002401785714285715,
+        "std": 0.2765873564498488,
+        "ci95_bootstrap": [
+          -0.02860022321428571,
+          0.025014508928571395
+        ]
+      },
+      "topK_overlap": {
+        "mean": 1.0,
+        "std": 0.0,
+        "ci95_bootstrap": [
+          1.0,
+          1.0
+        ]
+      },
+      "within_query_consistency": {
+        "mean": 0.6527918269054706,
+        "std": 0.04418153304590735,
+        "ci95_bootstrap": [
+          0.648601300594429,
+          0.6572246633883003
+        ]
+      },
+      "shuffled_query_control": {
+        "mean": 0.5817721552105192,
+        "std": 0.06226551322015035,
+        "ci95_bootstrap": [
+          0.5757405477098729,
+          0.5878366239019381
+        ]
+      },
+      "consistency_gap": {
+        "mean": 0.07101967169495121,
+        "std": 0.05810202988019309,
+        "ci95_bootstrap": [
+          0.06543799580593589,
+          0.076763612306676
+        ]
+      },
+      "dominant_path_share": {
+        "mean": 0.5130154907603448,
+        "std": 0.04306095357175472,
+        "ci95_bootstrap": [
+          0.5087051982992201,
+          0.5174811780954345
+        ]
+      },
+      "top3_path_share": {
+        "mean": 0.8781455451982799,
+        "std": 0.020261843410263002,
+        "ci95_bootstrap": [
+          0.8760909512536694,
+          0.8800461335085271
+        ]
+      },
+      "path_entropy_normalized": {
+        "mean": 0.5032434759408297,
+        "std": 0.03698644728652789,
+        "ci95_bootstrap": [
+          0.4997868361975235,
+          0.5069851604583917
+        ]
+      },
+      "dominant_path_probability_drop": {
+        "mean": 0.19054852811345174,
+        "std": 0.039765249574989336,
+        "ci95_bootstrap": [
+          0.18681336180448063,
+          0.19443143389967613
+        ]
+      },
+      "random_path_probability_drop": {
+        "mean": 0.05196514902546582,
+        "std": 0.028114518413778496,
+        "ci95_bootstrap": [
+          0.049335729241421156,
+          0.05467737825388394
+        ]
+      },
+      "dominant_vs_random_deletion_advantage": {
+        "mean": 0.13858337908798593,
+        "std": 0.04025960066887026,
+        "ci95_bootstrap": [
+          0.1348513667151968,
+          0.14252611669475282
+        ]
+      },
+      "path_usage": {
+        "active_paths": 9,
+        "distribution": [
+          0.009,
+          0.051833333333333335,
+          0.2776666666666667,
+          0.26,
+          0.13133333333333333,
+          0.0,
+          0.008333333333333333,
+          0.035666666666666666,
+          0.207,
+          0.019166666666666665
+        ],
+        "largest_share": 0.2776666666666667,
+        "entropy_normalized": 0.7509209765055457
+      }
+    }
+  },
+  "table8": [
+    {
+      "K": 5,
+      "queries": 400,
+      "fidelity_spearman": 1.0,
+      "shuffled_fidelity": -0.002401785714285715,
+      "topK_overlap": 1.0,
+      "within_query_consistency": 0.7631467702805003,
+      "shuffled_consistency": 0.6401326909466861,
+      "consistency_gap": 0.12301407933381416,
+      "dominant_path_share_percent": 39.958343831079546,
+      "top3_path_share_percent": 78.78371470064123,
+      "path_entropy_normalized": 0.6437330710546786,
+      "dominant_path_probability_drop": 0.44391269698660385,
+      "random_path_probability_drop": 0.12144589009236582,
+      "dominant_vs_random_deletion_advantage": 0.32246680689423807,
+      "active_paths": 9,
+      "largest_usage_percent": 36.6,
+      "usage_entropy_normalized": 0.7153768464748419
+    },
+    {
+      "K": 10,
+      "queries": 400,
+      "fidelity_spearman": 1.0,
+      "shuffled_fidelity": -0.002401785714285715,
+      "topK_overlap": 1.0,
+      "within_query_consistency": 0.6971060709809853,
+      "shuffled_consistency": 0.6054454023241458,
+      "consistency_gap": 0.09166066865683949,
+      "dominant_path_share_percent": 44.570846790396914,
+      "top3_path_share_percent": 83.61171973010991,
+      "path_entropy_normalized": 0.5805623503904451,
+      "dominant_path_probability_drop": 0.2799426453906403,
+      "random_path_probability_drop": 0.07484667866845367,
+      "dominant_vs_random_deletion_advantage": 0.20509596672218663,
+      "active_paths": 9,
+      "largest_usage_percent": 31.2,
+      "usage_entropy_normalized": 0.7621958049510466
+    },
+    {
+      "K": 15,
+      "queries": 400,
+      "fidelity_spearman": 1.0,
+      "shuffled_fidelity": -0.002401785714285715,
+      "topK_overlap": 1.0,
+      "within_query_consistency": 0.6527918269054706,
+      "shuffled_consistency": 0.5817721552105192,
+      "consistency_gap": 0.07101967169495121,
+      "dominant_path_share_percent": 51.30154907603448,
+      "top3_path_share_percent": 87.814554519828,
+      "path_entropy_normalized": 0.5032434759408297,
+      "dominant_path_probability_drop": 0.19054852811345174,
+      "random_path_probability_drop": 0.05196514902546582,
+      "dominant_vs_random_deletion_advantage": 0.13858337908798593,
+      "active_paths": 9,
+      "largest_usage_percent": 27.766666666666666,
+      "usage_entropy_normalized": 0.7509209765055457
+    }
+  ]
+}

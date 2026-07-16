@@ -1,0 +1,11 @@
+{
+  "protocol_sha256": "753d8a646c4dbf50d93e38902edd289b3d3f7038f5af4bd1c8ce086b32e25d82",
+  "source_graph": "data/processed/semantic_graph.pkl (not included)",
+  "removed_target_holdout_edges": 1000,
+  "validation_queries": 400,
+  "test_queries": 400,
+  "queries": 400,
+  "candidates_per_query": 15,
+  "validation_proxy_users": 502,
+  "test_proxy_users": 498
+}

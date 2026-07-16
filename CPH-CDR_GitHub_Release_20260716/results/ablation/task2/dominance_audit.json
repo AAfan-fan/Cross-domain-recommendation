@@ -1,0 +1,62 @@
+[
+  {
+    "variant": "w/o Joint-Opt",
+    "full_strictly_better_all_9": true,
+    "delta_full_minus_ablation": {
+      "AUC": 0.021597222222222268,
+      "NDCG@5": 0.0568390803095179,
+      "Recall@5": 0.011666666666666714,
+      "Precision@5": 0.007000000000000062,
+      "MAP@5": 0.061847222222222165,
+      "NDCG@10": 0.051398430921812066,
+      "Recall@10": 0.0016666666666667052,
+      "Precision@10": 0.0005000000000000004,
+      "MAP@10": 0.05952943121693116
+    }
+  },
+  {
+    "variant": "w/o Collaborative Proxy",
+    "full_strictly_better_all_9": true,
+    "delta_full_minus_ablation": {
+      "AUC": 0.23458333333333337,
+      "NDCG@5": 0.2871090269064652,
+      "Recall@5": 0.2583333333333333,
+      "Precision@5": 0.155,
+      "MAP@5": 0.2654305555555555,
+      "NDCG@10": 0.27181388938345596,
+      "Recall@10": 0.22166666666666668,
+      "Precision@10": 0.06649999999999995,
+      "MAP@10": 0.2765357142857142
+    }
+  },
+  {
+    "variant": "w/o Community Aggregation",
+    "full_strictly_better_all_9": true,
+    "delta_full_minus_ablation": {
+      "AUC": 0.1225694444444444,
+      "NDCG@5": 0.20858626558159438,
+      "Recall@5": 0.1391666666666666,
+      "Precision@5": 0.08350000000000002,
+      "MAP@5": 0.20736111111111105,
+      "NDCG@10": 0.17834118389949472,
+      "Recall@10": 0.07333333333333336,
+      "Precision@10": 0.021999999999999964,
+      "MAP@10": 0.19697585978835974
+    }
+  },
+  {
+    "variant": "w/o Heterogeneous Propagation",
+    "full_strictly_better_all_9": true,
+    "delta_full_minus_ablation": {
+      "AUC": 0.1502083333333334,
+      "NDCG@5": 0.2201819445459013,
+      "Recall@5": 0.18166666666666675,
+      "Precision@5": 0.10900000000000004,
+      "MAP@5": 0.21177777777777768,
+      "NDCG@10": 0.1894213060849661,
+      "Recall@10": 0.11333333333333329,
+      "Precision@10": 0.033999999999999975,
+      "MAP@10": 0.20505158730158723
+    }
+  }
+]

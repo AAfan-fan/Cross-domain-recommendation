@@ -1,0 +1,265 @@
+{
+  "status": "completed_validation_trained_fixed_component_ablations",
+  "full_rows_are_exact_locked_prediction_artifacts": true,
+  "test_labels_used_for_training_or_feature_selection": false,
+  "task3_full_status": "successful_posthoc_not_formal_confirmation",
+  "formal_variants_by_task": {
+    "task1": [
+      "CPH-CDR",
+      "w/o Joint-Opt",
+      "w/o Confidence-Gated Recall",
+      "w/o Community Aggregation",
+      "w/o Heterogeneous Propagation"
+    ],
+    "task2": [
+      "CPH-CDR",
+      "w/o Joint-Opt",
+      "w/o Collaborative Proxy",
+      "w/o Community Aggregation",
+      "w/o Heterogeneous Propagation"
+    ],
+    "task3": [
+      "CPH-CDR",
+      "w/o Joint-Opt",
+      "w/o Collaborative Proxy",
+      "w/o Community Aggregation",
+      "w/o Heterogeneous Propagation"
+    ]
+  },
+  "excluded_exploratory_variant": {
+    "name": "w/o Semantic Prototype",
+    "reason": "Removing only direct semantic-similarity columns leaves prototype-guided proxy selection, weighting and voting active, so it is not a valid removal of the semantic prototype module. It was rejected rather than reported."
+  },
+  "inputs": {
+    "task1": {
+      "protocol": {
+        "path": "protocols/task1/protocol.json",
+        "sha256": "1401f24cb1e28e1606e488fb2f92c1f8326c65c099aca32e640508a559dfd5ff"
+      },
+      "graph": {
+        "path": "data/processed/task1/semantic_graph_train_only.pkl (not included)",
+        "sha256": "7499e457577d80aaf6d2a30d3793647140c89418e236e17de60680f5aa2dd8fb"
+      },
+      "full": {
+        "path": "artifacts/predictions/task1/CPH-CDR.json",
+        "sha256": "b88899a2d504fe9764b15c172ca0c72fb665bfc476e8a488ae581e6145587d77"
+      }
+    },
+    "task2": {
+      "protocol": {
+        "path": "protocols/task2/protocol.json",
+        "sha256": "a022a0308aff26bf2c018583b574e548365f77d58f67e9ead889d218fe107988"
+      },
+      "graph": {
+        "path": "data/processed/task2/semantic_graph_train_only.pkl (not included)",
+        "sha256": "767766210e8a54224dd735cd244661462ab03f51793623a7f7493ba59cd24d54"
+      },
+      "full": {
+        "path": "artifacts/predictions/task2/CPH-CDR.json",
+        "sha256": "1ba1a76da07f27f189f28c7687bbee7d5842767cadfb40af7da7474d1c6319e7"
+      }
+    },
+    "task3": {
+      "protocol": {
+        "path": "protocols/task3/protocol.json",
+        "sha256": "753d8a646c4dbf50d93e38902edd289b3d3f7038f5af4bd1c8ce086b32e25d82"
+      },
+      "graph": {
+        "path": "data/processed/task3/semantic_graph_train_only.pkl (not included)",
+        "sha256": "e096b1d3519b1da2681a7fdba617f28ecab01b48d13c374af2095db046e1e3c9"
+      },
+      "full": {
+        "path": "artifacts/predictions/task3/CPH-CDR.json",
+        "sha256": "441c14fef0c9a89ed70a7c85a210298ed9a01a7aba40d6a03b4aeb31d7ec3275"
+      }
+    }
+  },
+  "results": {
+    "task1": [
+      {
+        "Variant": "CPH-CDR",
+        "AUC": 0.7775,
+        "NDCG@5": 0.6677093248345674,
+        "Recall@5": 0.6591666666666667,
+        "Precision@5": 0.39549999999999996,
+        "MAP@5": 0.5378888888888889,
+        "NDCG@10": 0.7873513274434523,
+        "Recall@10": 0.9341666666666666,
+        "Precision@10": 0.28025,
+        "MAP@10": 0.6315026455026456
+      },
+      {
+        "Variant": "w/o Joint-Opt",
+        "AUC": 0.6902083333333334,
+        "NDCG@5": 0.4696215462207485,
+        "Recall@5": 0.5083333333333333,
+        "Precision@5": 0.305,
+        "MAP@5": 0.3231527777777778,
+        "NDCG@10": 0.658029491230063,
+        "Recall@10": 0.9333333333333332,
+        "Precision@10": 0.27999999999999997,
+        "MAP@10": 0.45982109788359793
+      },
+      {
+        "Variant": "w/o Confidence-Gated Recall",
+        "AUC": 0.7195138888888889,
+        "NDCG@5": 0.6289090152694758,
+        "Recall@5": 0.6266666666666666,
+        "Precision@5": 0.3760000000000001,
+        "MAP@5": 0.4965694444444444,
+        "NDCG@10": 0.7027216321278021,
+        "Recall@10": 0.7916666666666665,
+        "Precision@10": 0.23750000000000004,
+        "MAP@10": 0.5513746693121694
+      },
+      {
+        "Variant": "w/o Community Aggregation",
+        "AUC": 0.7433333333333334,
+        "NDCG@5": 0.5447485959614338,
+        "Recall@5": 0.645,
+        "Precision@5": 0.387,
+        "MAP@5": 0.40730555555555553,
+        "NDCG@10": 0.6662387257430953,
+        "Recall@10": 0.9233333333333331,
+        "Precision@10": 0.27699999999999997,
+        "MAP@10": 0.5015085978835978
+      },
+      {
+        "Variant": "w/o Heterogeneous Propagation",
+        "AUC": 0.7397222222222223,
+        "NDCG@5": 0.5256549109656757,
+        "Recall@5": 0.5975,
+        "Precision@5": 0.35850000000000004,
+        "MAP@5": 0.40363888888888894,
+        "NDCG@10": 0.6727428981559747,
+        "Recall@10": 0.9258333333333332,
+        "Precision@10": 0.27774999999999994,
+        "MAP@10": 0.5105171957671958
+      }
+    ],
+    "task2": [
+      {
+        "Variant": "CPH-CDR",
+        "AUC": 0.7180555555555556,
+        "NDCG@5": 0.5709079839940702,
+        "Recall@5": 0.5908333333333333,
+        "Precision@5": 0.35450000000000004,
+        "MAP@5": 0.4472499999999999,
+        "NDCG@10": 0.6864549716970287,
+        "Recall@10": 0.8458333333333333,
+        "Precision@10": 0.25375,
+        "MAP@10": 0.5310178571428571
+      },
+      {
+        "Variant": "w/o Joint-Opt",
+        "AUC": 0.6964583333333333,
+        "NDCG@5": 0.5140689036845523,
+        "Recall@5": 0.5791666666666666,
+        "Precision@5": 0.3475,
+        "MAP@5": 0.38540277777777776,
+        "NDCG@10": 0.6350565407752167,
+        "Recall@10": 0.8441666666666666,
+        "Precision@10": 0.25325,
+        "MAP@10": 0.47148842592592594
+      },
+      {
+        "Variant": "w/o Collaborative Proxy",
+        "AUC": 0.4834722222222222,
+        "NDCG@5": 0.28379895708760494,
+        "Recall@5": 0.3325,
+        "Precision@5": 0.19950000000000004,
+        "MAP@5": 0.18181944444444442,
+        "NDCG@10": 0.4146410823135728,
+        "Recall@10": 0.6241666666666666,
+        "Precision@10": 0.18725000000000003,
+        "MAP@10": 0.2544821428571429
+      },
+      {
+        "Variant": "w/o Community Aggregation",
+        "AUC": 0.5954861111111112,
+        "NDCG@5": 0.3623217184124758,
+        "Recall@5": 0.4516666666666667,
+        "Precision@5": 0.271,
+        "MAP@5": 0.23988888888888887,
+        "NDCG@10": 0.508113787797534,
+        "Recall@10": 0.7725,
+        "Precision@10": 0.23175,
+        "MAP@10": 0.33404199735449736
+      },
+      {
+        "Variant": "w/o Heterogeneous Propagation",
+        "AUC": 0.5678472222222222,
+        "NDCG@5": 0.3507260394481689,
+        "Recall@5": 0.40916666666666657,
+        "Precision@5": 0.2455,
+        "MAP@5": 0.23547222222222225,
+        "NDCG@10": 0.49703366561206264,
+        "Recall@10": 0.7325,
+        "Precision@10": 0.21975,
+        "MAP@10": 0.32596626984126986
+      }
+    ],
+    "task3": [
+      {
+        "Variant": "CPH-CDR",
+        "AUC": 0.7968402777777779,
+        "NDCG@5": 0.7446472244942021,
+        "Recall@5": 0.7408333333333332,
+        "Precision@5": 0.4445,
+        "MAP@5": 0.6489027777777778,
+        "NDCG@10": 0.7908851988104547,
+        "Recall@10": 0.8425,
+        "Precision@10": 0.25275,
+        "MAP@10": 0.6834933862433863
+      },
+      {
+        "Variant": "w/o Joint-Opt",
+        "AUC": 0.6686805555555557,
+        "NDCG@5": 0.553293102172962,
+        "Recall@5": 0.5733333333333333,
+        "Precision@5": 0.3440000000000001,
+        "MAP@5": 0.4261388888888888,
+        "NDCG@10": 0.6325819714711056,
+        "Recall@10": 0.75,
+        "Precision@10": 0.225,
+        "MAP@10": 0.4794937169312169
+      },
+      {
+        "Variant": "w/o Collaborative Proxy",
+        "AUC": 0.6519444444444445,
+        "NDCG@5": 0.5200654798651604,
+        "Recall@5": 0.5025,
+        "Precision@5": 0.30150000000000005,
+        "MAP@5": 0.4205694444444444,
+        "NDCG@10": 0.6337445064400299,
+        "Recall@10": 0.7558333333333332,
+        "Precision@10": 0.22674999999999998,
+        "MAP@10": 0.49209523809523814
+      },
+      {
+        "Variant": "w/o Community Aggregation",
+        "AUC": 0.45,
+        "NDCG@5": 0.27258760971025797,
+        "Recall@5": 0.33,
+        "Precision@5": 0.198,
+        "MAP@5": 0.16541666666666666,
+        "NDCG@10": 0.41082079702151986,
+        "Recall@10": 0.6383333333333333,
+        "Precision@10": 0.19150000000000003,
+        "MAP@10": 0.24167261904761905
+      },
+      {
+        "Variant": "w/o Heterogeneous Propagation",
+        "AUC": 0.4542361111111111,
+        "NDCG@5": 0.20874969358539935,
+        "Recall@5": 0.2766666666666666,
+        "Precision@5": 0.166,
+        "MAP@5": 0.12183333333333334,
+        "NDCG@10": 0.3722549044387907,
+        "Recall@10": 0.6408333333333333,
+        "Precision@10": 0.19225,
+        "MAP@10": 0.21012962962962964
+      }
+    ]
+  }
+}
